@@ -1,42 +1,57 @@
 # Hi, I'm Orkun Eren Aydın
 
-Final-year Computer Engineering student at Atatürk University, focused on gameplay programming with Unity and C#.
+Final-year Computer Engineering student at Atatürk University, interested in **software engineering, computer vision, deep learning, and real-time systems**.
 
-I enjoy designing gameplay systems with clear responsibilities, replaceable components, and a deliberate separation between gameplay logic and presentation. I am currently improving my skills in multiplayer architecture, character movement, physics, interaction systems, and core computer science fundamentals.
+I enjoy understanding how systems work, from data processing and model training to software architecture and performance optimization. My background includes Unity and C# development, an iOS software engineering internship, and hands-on machine learning projects using Python and PyTorch.
+
+## Current focus
+
+- Computer vision and deep learning with Python, PyTorch, NumPy, and OpenCV.
+- Modular software architecture, performance analysis, and efficient data processing.
+- C++ fundamentals, data structures, algorithms, and operating systems.
 
 ## Featured projects
 
+### [Aerial Semantic Segmentation Pipeline](https://github.com/OrkunEren/SemanticImageProcess)
+
+An end-to-end deep learning training pipeline developed as part of a TÜBİTAK 2209-A research project on vision-based UAV safe landing.
+
+- Built a reusable pipeline for 400 aerial image–mask pairs and 24 semantic label IDs, including validation, preprocessing, training, and evaluation.
+- Implemented RGB bit packing, dense lookup tables, fingerprint-based caching, and optimized CPU–GPU data transfers.
+- Reduced training epoch time from approximately 31.2 s to 1.26 s in development benchmarks (FP32; different startup conditions).
+- Trained a CNN from scratch and implemented IoU metrics, checkpoint management, experiment history, and visualization.
+
+**Stack:** Python, PyTorch, CUDA, NumPy, OpenCV, TorchMetrics, Matplotlib
+
+The segmentation baseline is implemented; U-Net, monocular depth estimation, and safe-landing decision integration are planned research stages.
+
 ### [Unity Multiplayer Gameplay Systems](https://github.com/OrkunEren/Unity-Multiplayer-Gameplay-Systems)
 
-A curated code portfolio from an in-development multiplayer sea-adventure project. It includes interaction architecture, character movement and swimming, moving-platform synchronization, server-side motion validation, network animation, and multi-point ship buoyancy.
+A curated code portfolio exploring networked gameplay, modular interaction, character movement, moving-platform synchronization, server-side motion validation, and multi-point ship buoyancy.
 
-**Focus:** Unity 6, C#, Netcode for GameObjects, gameplay architecture, networking, physics
+**Stack:** C#, Unity, Netcode for GameObjects, physics simulation
 
 ### [Custom Character Controller & Behaviour Tree](https://github.com/OrkunEren/unity-character-controller-behaviour-tree)
 
-An interface-driven character motor and code-based behaviour tree. Player input and AI can use the same movement implementation through interchangeable provider interfaces.
+An interface-driven character motor and code-based behaviour tree with reusable movement components shared by player input and AI.
 
-**Focus:** CharacterController, movement abstraction, slope handling, AI, behaviour trees
+**Focus:** Component architecture, movement abstraction, slope handling, behaviour trees
 
 ### [Unity Modular Survival Core](https://github.com/OrkunEren/Unity-Modular-Survival-Core)
 
-A survival-game prototype exploring event-driven communication between gameplay systems such as weather, player vitals, inventory, audio, and environmental effects.
+An event-driven simulation prototype connecting weather, player vitals, inventory, audio, and environmental effects through modular systems.
 
-**Focus:** C# events, ScriptableObjects, modular gameplay systems, system communication
+**Focus:** C# events, ScriptableObjects, system communication
 
-## Technical interests
+## Technologies
 
-- Gameplay systems and clean code boundaries
-- Multiplayer gameplay and networked presentation
-- Character controllers, physics, and moving platforms
-- Interaction and inventory architecture
-- AI systems and behaviour trees
-- Data structures, algorithms, and deeper C# fundamentals
+| Area | Tools |
+|---|---|
+| Programming | Python, C#, Swift, SQL; C++ (foundational) |
+| Computer vision & ML | PyTorch, NumPy, OpenCV, TorchMetrics, Matplotlib, CUDA |
+| Software development | Git, GitHub, Linux, Unity, SwiftUI |
+| Engineering interests | Modular architecture, algorithms, performance optimization, real-time systems |
 
-## Tools and technologies
-
-`Unity` `C#` `Git`
-
-## Contact
+## Connect
 
 [LinkedIn](https://www.linkedin.com/in/orkun-eren-ayd%C4%B1n-216b85264/)
