@@ -12,9 +12,9 @@ I enjoy understanding how systems work, from data processing and model training 
 
 ## Featured projects
 
-### [Aerial Semantic Segmentation Pipeline](https://github.com/OrkunEren/SemanticImageProcess)
+### [UAV Safe Landing Research](https://github.com/OrkunEren/SemanticImageProcess)
 
-An end-to-end deep learning training pipeline for a vision-based UAV safe-landing research project being prepared for the TÜBİTAK 2209-A program. The project is not presented as approved or funded by TÜBİTAK.
+An ongoing research project on vision-based UAV safe landing. Its current milestone is an end-to-end deep learning pipeline for aerial semantic segmentation.
 
 - Built a reusable pipeline for 400 aerial image–mask pairs and 24 semantic label IDs, including validation, preprocessing, training, and evaluation.
 - Implemented RGB bit packing, dense lookup tables, fingerprint-based caching, and optimized CPU–GPU data transfers.
